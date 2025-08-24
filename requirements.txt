@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pydantic
+facenet-pytorch
+torch
+torchvision
+qdrant-client
+numpy
+pandas
+scikit-learn
+python-multipart
+kagglehub
+opencv-python-headless
